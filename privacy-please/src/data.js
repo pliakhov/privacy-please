@@ -1,5 +1,5 @@
 export const pages = [
- ['home','★','Home sweet homepage'], ['viral','✦','OMG! I went viral!'], ['faces','☺','Context collapse in action'], ['time','⌛','Internet time machine'], ['ai','▣','The AI knows too much'], ['detective','⌕','Privacy detective'], ['links','↗','Cool links & stuff']
+ ['home','★','Homepage!'], ['viral','✦','OMG! I went viral!'], ['faces','☺','Context collapse in action'], ['time','⌛','Internet time machine'], ['ai','▣','The AI knows too much'], ['detective','⌕','Privacy detective'], ['links','↗','Cool links & stuff']
 ];
 export const stages = [
  {time:'8:00 PM • upload',views:24,groups:['Friends'],messages:[['Bestie99','HAHA, that is so us before a test.']],opportunity:'You made your friends laugh.',risk:'Your intended audience knows your school jokes.'},
@@ -15,8 +15,8 @@ export const scenarios = [
 export const timeStages = [
  ['13','The upload','You post a goofy lip-sync clip for your friends. They know it is a joke.'],
  ['16','New friends','A recommendation brings the old clip into your new classmates’ feeds.'],
- ['18','A new chapter','A club member finds a repost. The original date and caption are missing.'],
- ['23','A different you','A colleague sees the clip. You have grown, but the clip has stayed the same.']
+ ['18','A new chapter','A university classmate finds a repost. The original time, date and caption are missing.'],
+ ['23','A different you','A work colleague finds the clip. You are older, but the clip has stayed the same.']
 ];
 export const clues = [
  {quote:'We collect the videos you upload and the device you use.',question:'What information is collected?',options:['Only my username','My videos and device information','Nothing if my account is private'],correct:1,why:'A private account can limit who sees posts, but it does not necessarily stop the service from collecting information.'},
