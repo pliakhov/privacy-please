@@ -65,3 +65,7 @@ The selected retro cartoon Detective P image is bundled at `public/images/detect
 ### Copyright notice
 
 The footer identifies this as an educational-only website and limits its copyright notice to original materials. Third-party materials, including the 8 Bit Surf recording, remain the property of their respective copyright holders. See `MUSIC-CREDITS.md` for the music attribution and usage conditions.
+
+### v16 — Paper-aligned lessons
+
+Six new lesson panels adapt the context collapse paper into accessible educational activities: historical foundations, imagined audiences and disclosure strategies, intentional and unintentional collapse, archival persistence, AI context mixing and rot, and contextual integrity. The existing seven routes and the original activities remain. All scenario data is fictional and the AI demonstrations are scripted. The resource list includes boyd (2002), Davis and Jurgenson (2014), and the Moss et al. (2026) preprint. The Goffman citation follows the 1956 edition used in the paper.

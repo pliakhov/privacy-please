@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 232"><g transform="translate(8 9) rotate(0 65.0 35.0)">
+    <rect x="4" y="4" width="130" height="70" fill="#a88dc6"/>
+    <rect width="130" height="70" fill="#ffde61" stroke="#56327f" stroke-width="2"/>
+    <path d="M2 68V2H128" fill="none" stroke="#fff" stroke-width="1.5"/>
+    <rect x="4" y="4" width="122" height="17" fill="#69419f"/>
+    <text x="8" y="16" font-family="Verdana,Arial,sans-serif" font-size="10" font-weight="bold" fill="white">SCHOOL</text>
+    <rect x="112" y="6" width="12" height="12" fill="#eee4ff" stroke="#432275" stroke-width=".7"/>
+    <path d="M115 9l6 6m0-6l-6 6" stroke="#432275" stroke-width="1.4"/>
+    <g transform="translate(28.6 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#9667dc"/>
+    <circle r="9" fill="#f5ba8b"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g><g transform="translate(65.0 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#48aab2"/>
+    <circle r="9" fill="#a56e4f"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g><g transform="translate(101.4 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#f487bc"/>
+    <circle r="9" fill="#f9d3a7"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g>
+    </g><g transform="translate(162 9) rotate(0 65.0 35.0)">
+    <rect x="4" y="4" width="130" height="70" fill="#a88dc6"/>
+    <rect width="130" height="70" fill="#c8acfa" stroke="#56327f" stroke-width="2"/>
+    <path d="M2 68V2H128" fill="none" stroke="#fff" stroke-width="1.5"/>
+    <rect x="4" y="4" width="122" height="17" fill="#69419f"/>
+    <text x="8" y="16" font-family="Verdana,Arial,sans-serif" font-size="10" font-weight="bold" fill="white">DISCORD</text>
+    <rect x="112" y="6" width="12" height="12" fill="#eee4ff" stroke="#432275" stroke-width=".7"/>
+    <path d="M115 9l6 6m0-6l-6 6" stroke="#432275" stroke-width="1.4"/>
+    <g transform="translate(28.6 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#48aab2"/>
+    <circle r="9" fill="#a56e4f"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g><g transform="translate(65.0 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#f487bc"/>
+    <circle r="9" fill="#f9d3a7"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g><g transform="translate(101.4 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#9667dc"/>
+    <circle r="9" fill="#f5ba8b"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g>
+    </g><g transform="translate(85 151) rotate(0 65.0 35.0)">
+    <rect x="4" y="4" width="130" height="70" fill="#a88dc6"/>
+    <rect width="130" height="70" fill="#a6e5bd" stroke="#56327f" stroke-width="2"/>
+    <path d="M2 68V2H128" fill="none" stroke="#fff" stroke-width="1.5"/>
+    <rect x="4" y="4" width="122" height="17" fill="#69419f"/>
+    <text x="8" y="16" font-family="Verdana,Arial,sans-serif" font-size="8" font-weight="bold" fill="white">FAMILY / WHATSAPP</text>
+    <rect x="112" y="6" width="12" height="12" fill="#eee4ff" stroke="#432275" stroke-width=".7"/>
+    <path d="M115 9l6 6m0-6l-6 6" stroke="#432275" stroke-width="1.4"/>
+    <g transform="translate(28.6 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#f487bc"/>
+    <circle r="9" fill="#f9d3a7"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g><g transform="translate(65.0 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#9667dc"/>
+    <circle r="9" fill="#f5ba8b"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g><g transform="translate(101.4 34) scale(1)" stroke="#432275" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M-11 23V14Q-11 5 0 5Q11 5 11 14V23Z" fill="#48aab2"/>
+    <circle r="9" fill="#a56e4f"/>
+    <path d="M-9 -1Q-12 -13 1 -10Q11 -11 9 -1L4 -5L-2 -4Z" fill="#44215d" stroke="none"/>
+    <circle cx="-3" cy="0" r="1.2" fill="#432275" stroke="none"/><circle cx="3" cy="0" r="1.2" fill="#432275" stroke="none"/>
+    <path d="M-2.5 4Q0 6 2.5 4" fill="none" stroke-width="1.2"/>
+    </g>
+    </g><g transform="translate(150 112)"><circle r="24" fill="#ffc48d" stroke="#42215f" stroke-width="3"/>
+    <path d="M-23 -5Q-28-32 0-27Q28-32 23-5L10-17L-8-13Z" fill="#44215d"/>
+    <ellipse cx="-8" cy="0" rx="2.5" ry="3" fill="#42215f"/><ellipse cx="8" cy="0" rx="2.5" ry="3" fill="#42215f"/><path d="M-7 8Q0 15 7 8" stroke="#42215f" stroke-width="2" fill="none"/></g><text x="150" y="145" text-anchor="middle" font-family="Verdana,Arial,sans-serif" font-weight="bold" font-size="11" fill="#42215f">YOU</text></svg>
