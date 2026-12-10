@@ -28,13 +28,56 @@ export function CollapseTypes(){
  const cases=[['CONTEXT COLLUSION','You deliberately invite school friends, online friends and family to your birthday party. You wanted these groups to meet.'],['CONTEXT COLLISION','A friend screenshots a private gaming joke and sends it to classmates without your knowledge. You did not choose to combine those audiences.']];
  return panel('TWO WAYS CONTEXTS CAN COLLAPSE',e('div','paper-tabs',pick('On purpose',mode===0,()=>setMode(0)),pick('By accident',mode===1,()=>setMode(1))),e('div','paper-flow',card('School',e('div','paper-symbol','☺')),card('Online friends',e('div','paper-symbol','☺')),mode===0?card('Family',e('div','paper-symbol','☺')):null),live(h('strong',null,cases[mode][0]),p(cases[mode][1])),p('The difference is intention, not whether the outcome is good or bad. Even an unexpected collision can lead to new connections, useful information or recognition.'),details('Real examples from Davis & Jurgenson',p('A wedding deliberately brings friends and relatives together. In contrast, Google Buzz exposed some users’ frequent email contacts to unintended audiences.')),source('Davis & Jurgenson (2014). Birthday and gaming scenarios are fictional.'));
 }
-export function ArchiveExample(){return panel('WEB ARCHIVE / THE INTERNET REMEMBERS',p('In 2002, danah boyd examined Usenet, an early discussion system. Archived discussions became searchable beyond the communities where they were originally written, making it harder to manage different facets of identity.'),e('div','paper-flow',card('THEN',p('A message in a discussion group.')),e('div','paper-divider','→'),card('NOW',p('An old message found through a search.'))),p('Brandtzaeg and Lüders later examined Facebook Timeline: chronological access to old posts, as well as likes, comments and shares, can bring the past into the present. Time collapse occurs when past and present contexts converge — not merely because information is stored.'),source('boyd (2002), pp. 28–36; Brandtzaeg & Lüders (2018).'));}
+export function ArchiveExample(){
+ const [open,setOpen]=React.useState(false);
+ const toggle=()=>setOpen(value=>!value);
+ const controls={'aria-controls':'web-archive-panel'};
+ return e('section','goffman-launchpad'+(open?' open':' closed'),
+  e('div','goffman-launch-row',
+   h('button',{type:'button',className:'goffman-detective',onClick:toggle,'aria-expanded':open,...controls},
+    h('img',{src:'./images/detective-p.png',alt:'Detective P icon',width:72,height:55}),
+    h('span',null,'Detective P')
+   ),
+   h('div',{id:'web-archive-panel',className:'goffman-exe'+(open?' open':' minimized'),'aria-label':'Detective P web archive theory window'},
+    h('div',{className:'goffman-exe-bar',role:'button',tabIndex:0,'aria-expanded':open,onClick:toggle,onKeyDown:e=>{if(e.target===e.currentTarget&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggle();}}},
+     h('div',{className:'goffman-controls'},
+      h('button',{type:'button',className:'goffman-control','aria-label':'Minimize web archive explanation',...controls,onClick:e=>{e.stopPropagation();setOpen(false);}},'–'),
+      h('button',{type:'button',className:'goffman-control','aria-label':'Expand web archive explanation',...controls,onClick:e=>{e.stopPropagation();setOpen(true);}},'□')
+     ),
+     h('span',{className:'goffman-title'},'DETECTIVE_P.EXE'),
+     h('button',{type:'button',className:'goffman-drop','aria-label':open?'Minimize web archive explanation':'Expand web archive explanation','aria-expanded':open,...controls,onClick:e=>{e.stopPropagation();toggle();}},open?'▾':'▸')
+    ),
+    open
+     ? e('div','goffman-exe-body',
+        e('div','goffman-theory-intro',
+         h('strong',null,'THEORY FILE 03 / DETECTIVE P EXPLAINS'),
+         h('h3',null,'WEB ARCHIVE / THE INTERNET REMEMBERS'),
+         p('In 2002, danah boyd examined Usenet, an early discussion system. Archived discussions became searchable beyond the communities where they were originally written, making it harder to manage different facets of identity.'),
+         e('div','paper-flow',card('THEN',p('A message in a discussion group.')),e('div','paper-divider','→'),card('NOW',p('An old message found through a search.'))),
+         p('Brandtzaeg and Lüders later examined Facebook Timeline: chronological access to old posts, as well as likes, comments and shares, can bring the past into the present. Time collapse occurs when past and present contexts converge — not merely because information is stored.')
+        ),
+        e('div','goffman-footer-note',
+         h('span',null,'CLICK THE TITLE BAR OR USE THE BUTTONS TO MINIMIZE THIS WINDOW.'),
+         h('span',null,'boyd (2002), pp. 28–36; Brandtzaeg & Lüders (2018).')
+        )
+       )
+     : e('div','goffman-mini-hint','▸ WEB ARCHIVE / THE INTERNET REMEMBERS')
+   )
+  )
+ );
+}
 export function AIContextLab(){
  const [task,setTask]=React.useState(0);const [mix,setMix]=React.useState(false);const [old,setOld]=React.useState(false);
  const tasks=[['School project','Prepare a robotics club announcement.','Robotics meeting: Friday.','Family message: a relative’s private appointment.'],['Work project','Draft a message for Client A.','Client A: meeting on Tuesday.','Client B: confidential budget details.']]; const t=tasks[task];
  return panel('AI.EXE / KEEP YOUR CONTEXTS SEPARATE',p('To a developer, context might mean more documents and chat history. To a person, context may mean a particular class, project or client. More information does not always help an AI understand which information belongs where.'),e('div','paper-tabs',...tasks.map((x,i)=>pick(x[0],task===i,()=>{setTask(i);setMix(false);setOld(false);}))),p(h('strong',null,'Your request: '),t[1]),e('div','paper-flow',card('RELEVANT FILE',p(t[2])),card('OTHER CONTEXT',p(t[3]))),e('div','paper-tabs',pick(mix?'✓ Include unrelated file':'Include unrelated file',mix,()=>setMix(v=>!v)),pick(old?'✓ Include outdated chat':'Include outdated chat',old,()=>setOld(v=>!v))),live(h('strong',null,'SIMULATED AI OUTPUT'),p(t[2]+(mix?' '+t[3]:'')+(old?' Reminder: use the old schedule from last year.':'')),p(mix?'Context collapse: the AI mixed information from separate contexts.':'The other context is excluded.'),old?p('Context rot: the old schedule is no longer relevant, but the system still uses it.'):null),p('A lawyer must keep client information separate even when cases are similar. Mixing it into another client’s output could expose confidential material. Not every context error is a privacy violation, but inappropriate collection, use or disclosure can cause one.'),details('Detective P’s AI safety tips',p('The research also describes old ads or earlier chat details resurfacing when they are no longer relevant. Keep different projects or clients in separate workspaces where possible, use only the information needed, and review outputs before sharing. These are practical suggestions, not guarantees.' )),p('This is a scripted simulation, not a real AI tool. All information is fictional.'),source('Moss et al. (2026), sections 2.2, 5.3.1 and 5.3.2 (preprint). School and output examples are adaptations.'));
 }
+// Shared host for the Privacy Detective activities.
+export function DetectivePrompt({question,lead,tag='PRIVACY CHECK'}){
+ return e('div','detective-prompt',
+  e('div','detective-prompt-mascot',h('img',{src:'./images/detective-p.png',alt:'',width:720,height:551,decoding:'async'}),e('span','detective-prompt-name','DETECTIVE P')),
+  e('div','detective-prompt-bubble',e('div','detective-prompt-tag',tag),h('h3',null,question),lead?p(lead):null));
+}
 export function IntegrityLab(){
  const [recipient,setRecipient]=React.useState(0);
- return panel('PRIVACY CHECK / CONTEXTUAL INTEGRITY',p('Helen Nissenbaum explains that privacy is not simply secrecy or individual control. It concerns whether information flows in ways appropriate to a particular context.'),e('div','paper-flow',card('DOCTOR',p('Medical information')),e('div','paper-divider','→'),card(recipient===0?'MEDICAL SPECIALIST':'ADVERTISER',p(recipient===0?'Treatment':'Marketing'))),e('div','paper-tabs',pick('Send to specialist',recipient===0,()=>setRecipient(0)),pick('Sell to advertiser',recipient===1,()=>setRecipient(1))),live(h('strong',null,recipient===0?'APPROPRIATE':'INAPPROPRIATE IN THIS EXAMPLE'),p(recipient===0?'Sharing relevant information for care can be consistent with medical expectations and applicable confidentiality requirements.':'Selling the same information for advertising changes the recipient, purpose and conditions of sharing. It conflicts with the original medical context.')),p('Ask who sends information, who receives it, whose information it is, what type it is and under what conditions it is shared. Appropriate flows depend on these contextual norms.'),p('Privacy is also a design issue: platforms can make sharing, recommendations, retention and reuse easier across contexts. Audience controls help, but organizations also need to protect appropriate information flows.'),source('Nissenbaum (2011), p. 33. Educational example, not legal advice.'));
+ return panel('PRIVACY CHECK / CONTEXTUAL INTEGRITY',h(DetectivePrompt,{question:'Who should receive your medical information?',lead:'Hey, detective! Imagine your doctor has your medical information. Should it go to a medical specialist for treatment, or to an advertiser for marketing? Try both options and see what happens!'}),p('Helen Nissenbaum explains that privacy is not simply secrecy or individual control. It concerns whether information flows in ways appropriate to a particular context.'),e('div','paper-flow',card('DOCTOR',p('Medical information')),e('div','paper-divider','→'),card(recipient===0?'MEDICAL SPECIALIST':'ADVERTISER',p(recipient===0?'Treatment':'Marketing'))),e('div','paper-tabs',pick('Send to specialist',recipient===0,()=>setRecipient(0)),pick('Sell to advertiser',recipient===1,()=>setRecipient(1))),live(h('strong',null,recipient===0?'APPROPRIATE':'INAPPROPRIATE IN THIS EXAMPLE'),p(recipient===0?'Sharing relevant information for care can be consistent with medical expectations and applicable confidentiality requirements.':'Selling the same information for advertising changes the recipient, purpose and conditions of sharing. It conflicts with the original medical context.')),p('Ask who sends information, who receives it, whose information it is, what type it is and under what conditions it is shared. Appropriate flows depend on these contextual norms.'),p('Privacy is also a design issue: platforms can make sharing, recommendations, retention and reuse easier across contexts. Audience controls help, but organizations also need to protect appropriate information flows.'),source('Nissenbaum (2011), p. 33. Educational example, not legal advice.'));
 }

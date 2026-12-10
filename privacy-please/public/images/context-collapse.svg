@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>Fragmenting identity mask</title>
+  <rect x="2" y="2" width="96" height="96" rx="15" fill="#34145f"/>
+  <path d="M14 21Q34 29 50 18V82Q25 77 17 52Z" fill="#ffdf42"/>
+  <path d="M50 18Q69 28 84 21L81 43H69V55H77L67 68H56V81L50 82Z" fill="#b78aff"/>
+  <path d="M24 37Q34 29 43 39Q33 48 24 37ZM57 39Q68 29 77 37Q67 48 57 39Z" fill="#34145f"/>
+  <rect x="86" y="38" width="8" height="8" fill="#b78aff"/>
+  <rect x="81" y="55" width="8" height="8" fill="#ffdf42"/>
+  <rect x="70" y="75" width="8" height="8" fill="#b78aff"/>
+  <rect x="91" y="69" width="5" height="5" fill="#ffdf42"/>
+  <rect x="59" y="88" width="6" height="6" fill="#b78aff"/>
+</svg>

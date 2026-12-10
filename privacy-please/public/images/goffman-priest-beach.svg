@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 370" role="img" aria-labelledby="title desc">
+<title id="title">The same priest, two different social contexts</title><desc id="desc">A cartoon priest in clerical clothing speaks to parishioners at church, then relaxes in shorts with friends at the beach.</desc>
+<defs>
+ <clipPath id="church"><rect x="12" y="42" width="376" height="278"/></clipPath>
+ <clipPath id="beach"><rect x="412" y="42" width="376" height="278"/></clipPath>
+ <g id="head" stroke="#351748" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-11 30V48H14V27" fill="#ffc58e"/>
+  <path d="M-37 -1Q-49 -36 -25 -48Q-18 -65 -5 -53Q11 -67 24 -50Q45 -48 43 -17L35 9L-27 18Z" fill="#633b32"/>
+  <path d="M-30 -22Q-13 -37 1 -25Q15 -32 29 -23L34 -5Q46 -9 45 5Q44 14 34 16Q26 42 2 42Q-19 40 -30 22Q-44 21 -43 9Q-43 -1 -33 1Z" fill="#ffc58e"/>
+  <path d="M-23 -13Q-15 -19 -8 -13M8 -13Q16 -19 23 -13" fill="none" stroke-width="2.8"/>
+  <ellipse cx="-10" cy="1" rx="8" ry="11" fill="#fffef5" stroke-width="2.7"/><ellipse cx="15" cy="1" rx="8" ry="11" fill="#fffef5" stroke-width="2.7"/>
+  <ellipse cx="-7" cy="3" rx="3" ry="5" fill="#351748" stroke="none"/><ellipse cx="18" cy="3" rx="3" ry="5" fill="#351748" stroke="none"/>
+  <path d="M2 5Q-5 15 6 15" fill="none" stroke-width="2.5"/><path d="M-13 22Q2 29 18 20Q13 38 2 36Q-9 34 -13 22Z" fill="#351748" stroke-width="2"/><path d="M-4 31Q4 27 12 32Q5 37 -4 31Z" fill="#ff91ad" stroke="none"/>
+  <path d="M-38 8Q-31 3 -31 12M39 3Q34 0 34 9" fill="none" stroke-width="2"/>
+ </g>
+ <g id="person" stroke="#351748" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-30 69V43Q-29 25 -12 22H12Q29 25 30 43V69Z" fill="currentColor"/>
+  <circle cy="0" r="24" fill="#edaf84"/><path d="M-24 0Q-32 -29 -4 -28Q25 -35 26 1L16 -10L3 -6L-8 -14Z" fill="#55342e"/>
+  <circle cx="-7" cy="2" r="2.5" fill="#351748" stroke="none"/><circle cx="8" cy="2" r="2.5" fill="#351748" stroke="none"/><path d="M-7 13Q1 19 9 12" fill="none" stroke-width="2"/>
+ </g>
+ <g id="window" stroke="#563278" stroke-width="3" stroke-linejoin="round">
+  <path d="M0 110V38Q0 12 30 0Q60 12 60 38V110Z" fill="#a9e8ef"/>
+  <path d="M0 38L30 15L60 38L30 62Z" fill="#f8d44b"/><path d="M0 38L30 62L0 87ZM60 38L30 62L60 87Z" fill="#d7b9f8"/><path d="M0 87L30 62L60 87L30 110Z" fill="#f4a4cb"/><path d="M30 0V110M0 38H60M0 87H60" fill="none"/>
+ </g>
+ <g id="fleur" fill="#fff9dc"><path d="M0 -10Q-7 -3 -3 3Q-13 -5 -12 4Q-11 9 -5 5L-4 8H4L5 5Q11 9 12 4Q13 -5 3 3Q7 -3 0 -10Z"/><path d="M-4 9H4L0 15Z"/></g>
+</defs>
+<!-- Retro window frames -->
+<rect x="5" y="7" width="390" height="355" fill="#9277bd"/><rect x="405" y="7" width="390" height="355" fill="#9277bd"/>
+<g stroke="#45216d" stroke-width="3"><rect x="2" y="3" width="390" height="355" fill="#e9dcfa"/><rect x="402" y="3" width="390" height="355" fill="#e9dcfa"/></g>
+<path d="M5 355V6H389M405 355V6H789" fill="none" stroke="#fff" stroke-width="3"/>
+<rect x="10" y="11" width="374" height="26" fill="#54258a"/><rect x="410" y="11" width="374" height="26" fill="#54258a"/>
+<g font-family="monospace" font-weight="bold" font-size="14" fill="#fff"><text x="19" y="29">CHURCH.EXE</text><text x="419" y="29">BEACH.EXE</text></g>
+<g fill="#e8dbfa" stroke="#2d144d" stroke-width="1.5"><rect x="342" y="15" width="17" height="17"/><rect x="363" y="15" width="17" height="17"/><rect x="742" y="15" width="17" height="17"/><rect x="763" y="15" width="17" height="17"/></g>
+<g stroke="#351748" stroke-width="2" fill="none"><path d="M347 27H354M367 19L376 28M376 19L367 28M747 27H754M767 19L776 28M776 19L767 28"/></g>
+<!-- church -->
+<g clip-path="url(#church)">
+ <rect x="12" y="42" width="376" height="278" fill="#f8e7c6"/>
+ <path d="M12 250H388V320H12Z" fill="#d4b5a4"/><path d="M12 250H388M12 284H388M103 250L69 320M290 250L324 320" stroke="#ac877f" stroke-width="2"/>
+ <use xlink:href="#window" transform="translate(28 62)"/><use xlink:href="#window" transform="translate(310 62)"/>
+ <path d="M185 56H200V76H222V90H200V121H185V90H163V76H185Z" fill="#ffd646" stroke="#563278" stroke-width="3" stroke-linejoin="round"/>
+ <rect x="111" y="147" width="172" height="66" fill="#a786cb" stroke="#563278" stroke-width="3"/><path d="M105 143H289V158Q278 169 267 158Q256 169 245 158Q234 169 223 158Q212 169 201 158Q190 169 179 158Q168 169 157 158Q146 169 135 158Q124 169 113 158L105 158Z" fill="#fff9dc" stroke="#563278" stroke-width="2.5"/>
+ <g fill="#ffdf4d" stroke="#563278" stroke-width="2"><path d="M119 116H127V143H119Z M267 116H275V143H267Z"/><path d="M123 101Q133 115 123 115Q114 113 123 101ZM271 101Q281 115 271 115Q262 113 271 101Z" fill="#ffab45"/></g>
+ <!-- priest -->
+ <g transform="translate(195 190)" stroke="#351748" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-33 28Q-55 33 -63 61L-78 91Q-82 101 -72 106Q-64 111 -57 101L-36 76L-39 135H41L37 75L63 94Q75 100 80 89Q84 80 74 75L52 43Q43 28 29 28Z" fill="#40354e"/>
+  <path d="M-78 91L-84 99Q-88 106 -78 112Q-68 117 -61 106L-57 101M63 94L72 100Q83 104 89 94Q92 85 83 80L74 75" fill="#ffc58e"/>
+  <path d="M-39 135H41M0 57V135" fill="none"/><use xlink:href="#head"/>
+  <path d="M-16 43H17L13 54H-13Z" fill="#40354e"/><rect x="-6" y="43" width="13" height="10" fill="#fff9dc" stroke-width="2"/>
+  <path d="M-26 34L-12 53V130H-30L-33 47ZM27 34L13 53V130H31L34 47Z" fill="#9060cf" stroke-width="2.5"/>
+  <path d="M-25 95H-13M-19 89V109M14 95H26M20 89V109" stroke="#ffdc42" stroke-width="4"/>
+ </g>
+ <!-- audience foreground -->
+ <g transform="translate(54 267) scale(.94)" style="color:#64b9ab"><use xlink:href="#person"/><path d="M-22 -4Q-26 -27 -7 -26Q10 -31 23 -10L16 -13L9 -20L-7 -12Z" fill="#c6b9c8" stroke="#351748" stroke-width="2"/><path d="M-16 0H-2V9H-16ZM3 0H17V9H3ZM-2 4H3" stroke="#351748" stroke-width="2" fill="none"/></g>
+ <g transform="translate(337 263) scale(1.0)" style="color:#e994c1"><use xlink:href="#person"/><path d="M-23 10Q-39 -8 -24 -25Q-12 -41 3 -29Q19 -35 30 -17L23 1L14 -13L-8 -12Z" fill="#aa6741" stroke="#351748" stroke-width="3"/></g>
+ <path d="M12 299H108V320H12ZM288 299H388V320H288Z" fill="#b7794f" stroke="#563278" stroke-width="3"/>
+</g>
+<!-- beach -->
+<g clip-path="url(#beach)">
+ <rect x="412" y="42" width="376" height="278" fill="#a9e5fa"/>
+ <circle cx="454" cy="86" r="21" fill="#ffde42" stroke="#a86828" stroke-width="2.5"/>
+ <path d="M454 55V46M454 126V117M424 86H414M494 86H484M432 64L425 57M476 108L483 115M432 108L425 115M476 64L483 57" stroke="#b8822e" stroke-width="3" stroke-linecap="round"/>
+ <path d="M513 82Q508 69 523 65Q531 48 548 65Q569 60 573 75Q585 75 585 87H513Z" fill="#fff9dc" stroke="#6984b6" stroke-width="2"/>
+ <path d="M412 135H788V239H412Z" fill="#55c4cb"/><path d="M412 163Q428 156 444 163T476 163T508 163T540 163T572 163T604 163T636 163T668 163T700 163T732 163T764 163T796 163M412 190Q429 183 446 190T480 190T514 190T548 190T582 190T616 190T650 190T684 190T718 190T752 190T786 190" stroke="#e6fff4" stroke-width="3" fill="none"/>
+ <path d="M412 222Q458 209 501 220T589 222T677 222T765 222L788 218V320H412Z" fill="#f9d997"/><path d="M412 222Q458 209 501 220T589 222T677 222T765 222L788 218" stroke="#fff9dc" stroke-width="6" fill="none"/>
+ <path d="M722 96L685 247" stroke="#734763" stroke-width="6"/><path d="M650 113Q716 22 786 113Q758 100 739 116Q716 101 693 116Q670 102 650 113Z" fill="#9c6ce2" stroke="#351748" stroke-width="3"/><path d="M693 116Q695 73 722 61Q741 78 739 116Q716 101 693 116Z" fill="#ffdf4d" stroke="#351748" stroke-width="2.5"/>
+ <ellipse cx="600" cy="307" rx="61" ry="8" fill="#deba82"/>
+ <!-- same priest, casual clothing -->
+ <g transform="translate(600 141)" stroke="#351748" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-30 99L-32 153L-44 159Q-52 167 -43 170H-13Q-7 170 -7 160L-4 112M30 99L32 153L44 159Q52 167 43 170H13Q7 170 7 160L4 112" fill="#ffc58e"/>
+  <path d="M-37 88H37L43 130L6 134L0 108L-6 134L-43 130Z" fill="#9262d4"/>
+  <use xlink:href="#fleur" transform="translate(-24 114) scale(.65)" stroke="none"/><use xlink:href="#fleur" transform="translate(24 119) scale(.65)" stroke="none"/>
+  <path d="M-42 166H-10M10 166H42" stroke="#7353ad" stroke-width="7"/>
+  <path d="M-41 43L-58 62L-75 43Q-82 37 -87 44Q-92 49 -86 57L-68 81Q-59 90 -51 80L-33 65M41 43L59 71L43 88Q37 96 45 102Q52 106 58 98L75 78Q81 72 75 63L53 39" fill="#ffc58e"/>
+  <path d="M-20 35L-38 38L-56 59L-36 72L-29 62L-34 94Q0 100 35 94L30 62L36 72L56 59L39 38L20 35Z" fill="#fff9dc"/>
+  <use xlink:href="#head"/><path d="M-14 43Q0 53 15 43" fill="none" stroke-width="3"/>
+  <path d="M-3 101Q-20 91 -14 106Q-9 111 0 101Q16 91 16 104Q11 113 0 101M0 103L-6 116M0 103L6 116" stroke="#ffdf4d" stroke-width="2.6" fill="none"/>
+ </g>
+ <!-- beach friends -->
+ <g transform="translate(460 250) scale(.9)" style="color:#e78bc1"><use xlink:href="#person"/><path d="M-25 -5Q-28 -29 -8 -28Q10 -35 23 -15L18 -6L3 -16L-9 -8Z" fill="#bd6c36" stroke="#351748" stroke-width="2.5"/><path d="M-17 -1H-3V9H-17ZM3 -1H17V9H3Z" fill="#4a3268" stroke="#351748" stroke-width="2"/><path d="M-3 2H3" stroke="#351748" stroke-width="2"/></g>
+ <g transform="translate(742 254) scale(.9)" style="color:#ffdb4b"><use xlink:href="#person"/><path d="M-26 -6Q-23 -36 4 -29Q22 -27 26 -7H-26Z" fill="#4db9af" stroke="#351748" stroke-width="3"/><path d="M-26 -7H16Q19 1 -31 0Q-40 -2 -26 -7Z" fill="#4db9af" stroke="#351748" stroke-width="2.5"/></g>
+ <path d="M507 307L512 297L518 306L529 304L521 313L523 320L513 316L505 320L506 312L497 307Z" fill="#f18b80" stroke="#a95e61" stroke-width="1.8"/>
+</g>
+<g fill="none" stroke="#7654a5" stroke-width="2"><rect x="12" y="42" width="376" height="278"/><rect x="412" y="42" width="376" height="278"/></g>
+<g font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#492478" text-anchor="middle"><text x="197" y="343">AT CHURCH · WITH PARISHIONERS</text><text x="597" y="343">AT THE BEACH · WITH FRIENDS</text></g>
+</svg>

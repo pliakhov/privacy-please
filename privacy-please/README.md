@@ -49,15 +49,23 @@ Deployment configuration and documentation added; the v4 application source and 
 
 ## Optional soundtrack — 8 Bit Surf
 
-The retro Cyber Jukebox is mounted once in the shared sidebar, so playback continues as visitors switch between toolkit pages. Music is off by default, loops after activation, and has a volume control. The audio is served locally from the same website; there is no external player or tracking. No listening preferences are stored.
+The retro Cyber Jukebox is mounted once in the shared sidebar, so playback continues as visitors switch between toolkit pages. Music attempts to autoplay at 20% volume on page load, loops continuously, and has a volume control and an off button. If the browser blocks audible autoplay, playback is retried on the first click or keypress outside the player; visitors can also select MUSIC ON. Some mobile browsers may use device-level volume instead of the slider. The audio is served locally from the same website; there is no external player or tracking. No listening preferences are stored.
 
 1. Download the full-length MP3 from [8 Bit Surf by David Renda](https://www.fesliyanstudios.com/royalty-free-music/download/8-bit-surf/568).
 2. Rename the file `8-bit-surf.mp3` and place it in `public/music/`.
-3. Run `npm run dev` and select MUSIC ON to test playback. For production, run `npm run build` and verify the MP3 is present in `dist/music/`.
+3. Run `npm run dev` and check autoplay at 20% volume; if the browser blocks it, click the page or select MUSIC ON. For production, run `npm run build` and verify the MP3 is present in `dist/music/`.
 4. Commit/push the updated files using the existing GitHub Pages workflow, subject to the music license. Do not distribute the track as a standalone download or claim ownership; verify with the rights holder if you are unsure about including the MP3 in a public source repository.
 
 The audio itself is not included in this archive. Fesliyan Studios permits noncommercial educational background music use with credit and permits looping; see the [music policy](https://www.fesliyanstudios.com/policy). The credit appears in the player and on the Cool Links & Stuff page, with links to the official track, studio and policy. See [MUSIC-CREDITS.md](MUSIC-CREDITS.md). The track remains the property of its rights holder and is not licensed as project source code. Commercial use requires a separate license obtained via donation.
 
 ### Detective mascot
 
-The selected original pixel-art Detective Dot image is bundled at `public/images/detective-dot.png` and used in the masthead and home welcome panel. It loads locally with a relative path for GitHub Pages.
+The selected retro cartoon Detective P image is bundled at `public/images/detective-p.png` and used in the masthead and home welcome panel. It loads locally with a relative path for GitHub Pages.
+
+### Copyright notice
+
+The footer identifies this as an educational-only website and limits its copyright notice to original materials. Third-party materials, including the 8 Bit Surf recording, remain the property of their respective copyright holders. See `MUSIC-CREDITS.md` for the music attribution and usage conditions.
+
+### v16 — Paper-aligned lessons
+
+Six new lesson panels adapt the context collapse paper into accessible educational activities: historical foundations, imagined audiences and disclosure strategies, intentional and unintentional collapse, archival persistence, AI context mixing and rot, and contextual integrity. The existing seven routes and the original activities remain. All scenario data is fictional and the AI demonstrations are scripted. The resource list includes boyd (2002), Davis and Jurgenson (2014), and the Moss et al. (2026) preprint. The Goffman citation follows the 1956 edition used in the paper.
