@@ -140,3 +140,35 @@
 .ticker-toggle:active{border-style:inset}
 @media(max-width:540px){.ticker{gap:6px}.ticker-headline{padding-right:20px}.ticker-toggle{width:25px}}
 @media(prefers-reduced-motion:reduce){.ticker-track{animation:none;transform:none;width:auto;will-change:auto}.ticker-group{flex:1;flex-wrap:wrap;white-space:normal;gap:4px}.ticker-headline{flex:0 1 100%;padding:0}.ticker-group[aria-hidden="true"],.ticker-toggle{display:none}}
+
+
+/* Detective P hosts the privacy checks and policy investigations. */
+.detective-prompt{display:grid;grid-template-columns:clamp(70px,16%,118px) minmax(0,1fr);align-items:center;gap:16px;margin:3px 0 9px}
+.detective-prompt-mascot{min-width:0;display:flex;flex-direction:column;align-items:center;gap:5px}
+.detective-prompt-mascot img{display:block;width:100%;height:auto;filter:drop-shadow(2px 2px 0 #f4d54d)}
+.detective-prompt-name{font:bold 11px/1.3 'Courier New',monospace;color:#51248c;text-align:center}
+.detective-prompt-bubble{position:relative;min-width:0;background:#fff9d4;border:2px solid #51248c;padding:12px 14px;box-shadow:3px 3px 0 #bda1eb;border-radius:8px}
+.detective-prompt-bubble:before,.detective-prompt-bubble:after{content:'';position:absolute;top:calc(50% - 10px);right:100%;width:0;height:0;border:10px solid transparent;border-left:0;border-right-color:#51248c}
+.detective-prompt-bubble:after{right:calc(100% - 3px);border-right-color:#fff9d4}
+.detective-prompt-tag{font:bold 11px/1.3 'Courier New',monospace;color:#51248c;letter-spacing:.4px;margin-bottom:6px}
+.detective-prompt-bubble h3{font-size:clamp(16px,2vw,19px);color:#3f1b78;margin:0}
+.detective-prompt-bubble p{font-size:14px;line-height:1.5;margin:8px 0 0}
+@media(max-width:540px){.detective-prompt{grid-template-columns:64px minmax(0,1fr);gap:12px}.detective-prompt-bubble{padding:10px}.detective-prompt-name,.detective-prompt-tag{font-size:10px}}
+
+/* Book reference in Detective P's Goffman theory file */
+.goffman-book-reference{display:flex;gap:14px;align-items:flex-start}
+.goffman-book-cover{flex:0 0 112px;max-width:36%;margin:0;text-align:center}
+.goffman-book-cover img{display:block;width:100%;height:auto;border:2px solid #51248c;box-shadow:2px 2px 0 #9d83c5}
+.goffman-book-cover figcaption{font-size:10px;line-height:1.4;margin-top:7px;color:#523e6b}
+.goffman-book-copy{flex:1;min-width:0}
+.goffman-book-copy strong{display:inline;font:inherit;font-weight:bold;color:inherit;margin:0}
+@media(max-width:540px){.goffman-book-reference{gap:10px}.goffman-book-cover{flex-basis:88px}}
+
+/* Audience simulator: positive, unexpected and risk outcomes. */
+.audience-outcomes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch}
+.audience-outcomes .note{min-width:0;overflow-wrap:anywhere}
+.audience-risk-note{background:#ffe0d9;border-color:#a12666}
+.audience-risk-note strong{color:#7e164b}
+.audience-risk-note ul{margin:0;padding-left:18px;font-size:14px}
+.audience-risk-note li+li{margin-top:8px}
+@media(max-width:800px){.audience-outcomes{grid-template-columns:1fr}}

@@ -1,5 +1,5 @@
 export const pages = [
- ['home','★','Homepage!'], ['viral','✦','OMG! I went viral!'],  ['faces','☺','Context collapse in action'], ['time','⌛','Internet time machine'], ['ai','▣','The AI knows too much'],  ['detective','⌕','Privacy detective'], ['links','↗','Cool links & stuff']
+ ['home','★','Homepage!'], ['goffman','♟','Erving Goffman and Audience Segregation'], ['viral','✦','OMG! I went viral!'],  ['faces','☺','Context collapse in action'], ['identity','✎','Managing Your Online Identity!'], ['time','⌛','Internet time machine'], ['detective','⌕','Privacy detective'], ['links','↗','Cool links & stuff']
 ];
 export const stages = [
  {time:'8:00 PM • upload',views:24,groups:['Friends'],messages:[['Bestie99','HAHA, that is so us before a test.']],opportunity:'You made your friends laugh.',risk:'Your intended audience knows your school jokes.'},

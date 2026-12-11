@@ -154,3 +154,12 @@
 .detective-prompt-bubble h3{font-size:clamp(16px,2vw,19px);color:#3f1b78;margin:0}
 .detective-prompt-bubble p{font-size:14px;line-height:1.5;margin:8px 0 0}
 @media(max-width:540px){.detective-prompt{grid-template-columns:64px minmax(0,1fr);gap:12px}.detective-prompt-bubble{padding:10px}.detective-prompt-name,.detective-prompt-tag{font-size:10px}}
+
+/* Book reference in Detective P's Goffman theory file */
+.goffman-book-reference{display:flex;gap:14px;align-items:flex-start}
+.goffman-book-cover{flex:0 0 112px;max-width:36%;margin:0;text-align:center}
+.goffman-book-cover img{display:block;width:100%;height:auto;border:2px solid #51248c;box-shadow:2px 2px 0 #9d83c5}
+.goffman-book-cover figcaption{font-size:10px;line-height:1.4;margin-top:7px;color:#523e6b}
+.goffman-book-copy{flex:1;min-width:0}
+.goffman-book-copy strong{display:inline;font:inherit;font-weight:bold;color:inherit;margin:0}
+@media(max-width:540px){.goffman-book-reference{gap:10px}.goffman-book-cover{flex-basis:88px}}
